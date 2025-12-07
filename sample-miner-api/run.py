@@ -31,7 +31,7 @@ def main():
     
     # Get defaults from environment variables
     default_host = os.getenv("HOST", "0.0.0.0")
-    default_port = int(os.getenv("PORT", "8001"))
+    default_port = int("8080")
     
     parser = argparse.ArgumentParser(
         description="Sample Miner API Server",
